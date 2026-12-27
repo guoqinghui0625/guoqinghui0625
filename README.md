@@ -7,7 +7,7 @@
 ## 我是谁
 
 - 加德镁（深圳）植物营养科技有限公司 · 海南区域经理
-- 操盘「红牛含镁复合肥」海南市场，覆盖全岛 200 家专营店
+- 操盘「红牛含镁复合肥」海南市场，全岛约 200 家红牛含镁复合肥专营店（海南及时雨公司）
 - 自我定位：农资行业 FDE（AI 操盘手）
 
 ## 我在做什么
@@ -21,6 +21,7 @@
 ## 我的作品
 
 - [mcd-save-nutrition-skills](https://github.com/guoqinghui0625/mcd-save-nutrition-skills) — 麦当劳省钱营养师 Skill（麦当劳 MCP + WorkBuddy）
+- [hongniuge-poster-skill](https://github.com/guoqinghui0625/hongniuge-poster-skill) — 海南红牛哥·黄黑笔刷实景风海报 Skill（MIT，实景海报提示词与调用规范）
 
 ## 关注我在做的
 
